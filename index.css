@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.bg{
+    background-color:lightseagreen;
+    width:100vw;
+    height:100vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background-color:lightpink;
+    width:540px;
+    height:300px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius:20px;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.3);
+    
+}
+
+.heading{
+    color:black;
+    font-size:40px;
+    font-weight:600;
+    font-family: sans-serif;
+}
+
+.timer{
+    color:grey;
+    font-size:50px;
+    font-weight:500;
+    font-family: sans-serif;
+    margin-top:16px;
+    margin-bottom: 16px;
+}
+
+.btn1{
+    background-color:greenyellow;
+    width:120px;
+    height:35px;
+    border:none;
+    border-radius:15px;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-right: 15px;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.3);
+}
+.btn2{
+    background-color:orange;
+    width:120px;
+    height:35px;
+    border:none;
+    border-radius:15px;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-right: 15px;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.3);
+}
+.btn3{
+    background-color:red;
+    width:120px;
+    height:35px;
+    border:none;
+    border-radius:15px;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.3);
+}
